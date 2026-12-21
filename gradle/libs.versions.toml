@@ -1,7 +1,7 @@
 [versions]
 commonsLang3 = "3.22.0"
 commonsRng = "1.7"
-springBoot = "4.2.0"
+springBoot = "4.2.1"
 vaadin = "25.4.0"
 
 [libraries]
